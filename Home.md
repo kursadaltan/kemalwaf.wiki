@@ -1,55 +1,29 @@
-# Documentation Index
+# Documentation
 
-Welcome to kemal-waf documentation! This directory contains comprehensive guides for installation, configuration, and deployment.
+Guides for installing, configuring, and running kemal-waf.
 
-## Getting Started
+## Get started
 
-- [Installation Guide](Installation) - How to install and run kemal-waf
-- [Configuration Guide](Configuration) - Complete configuration reference
-- [Quick Start](installation.md#quick-start-with-docker-compose) - Get up and running in 5 minutes
+- **[Installation](Installation)** — Quick install from Docker Hub (no clone), custom config, Compose
+- **[Configuration](Configuration)** — WAF config file and options
 
-## Core Documentation
+## Guides
 
-### Setup & Configuration
-- [Installation](Installation) - Installation methods (Docker, manual, etc.)
-- [Configuration](Configuration) - WAF configuration file reference
-- [Environment Variables](Environment-Variables) - All environment variables
-- [Rule Format](Rules) - How to write and manage WAF rules
+- **[Rules](Rules)** — Rule format and how to add rules
+- **[TLS/HTTPS](TLS-HTTPS)** — SSL and Let's Encrypt
+- **[Deployment](Deployment)** — Production setup
+- **[Nginx](Nginx-Setup)** — Run behind a reverse proxy
 
-### Security & TLS
-- [TLS/HTTPS Setup](TLS-HTTPS) - SSL/TLS configuration and Let's Encrypt
-- [GeoIP Filtering](GeoIP-Filtering) - Country-based access control
+## Reference
 
-### Deployment
-- [Deployment Guide](Deployment) - Production deployment strategies
-- [Nginx Setup](Nginx-Setup) - Reverse proxy configuration
-- [API Reference](API-Reference) - API endpoints and usage
+- **[Environment variables](Environment-Variables)** — All env vars
+- **[GeoIP](GEOIP.md)** — Country-based blocking
+- **[API](API-Reference)** — Health, metrics, admin API
 
-## Documentation Structure
+## Other
 
-```
+- [Main README](../README.md)
+- [Contributing](../CONTRIBUTING.md)
+- [Changelog](../CHANGELOG.md)
 
-├── README.md (this file)
-├── installation.md
-├── configuration.md
-├── rules.md
-├── deployment.md
-├── nginx-setup.md
-├── tls-https.md
-├── api.md
-├── environment-variables.md
-└── geoip.md
-```
-
-## Quick Links
-
-- **Main README:** [../README.md](../README.md)
-- **Contributing:** [../CONTRIBUTING.md](../CONTRIBUTING.md)
-- **Changelog:** [../CHANGELOG.md](../CHANGELOG.md)
-
-## Need Help?
-
-- Open an issue on [GitHub](https://github.com/kursadaltan/kemalwaf/issues)
-- Check existing issues and discussions
-- Review the [Configuration Guide](Configuration) for common settings
-
+**Questions?** Open an [issue](https://github.com/kursadaltan/kemalwaf/issues) or check the [Configuration](Configuration) guide.
